@@ -388,7 +388,7 @@ Plusieurs améliorations peuvent être envisagées pour faire évoluer le projet
 
 Ce projet a été réalisé par :
 
-1. Khaoula Bhaou
+1. Khaoula Bhaou (https://github.com/khaoulabhaou)
 2. Khadija Echouiaar
 3. Tanirt Lachgar
 4. Noura Baihamou
