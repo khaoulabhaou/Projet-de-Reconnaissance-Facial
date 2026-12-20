@@ -1,170 +1,170 @@
 # FaceSecure AI
 
-**An intelligent authentication system using facial recognition and password verification.**
+**Un système intelligent d'authentification basé sur la reconnaissance faciale et la vérification par mot de passe.**
 
-FaceSecure AI is a web-based application designed to provide users with a secure and convenient way to authenticate themselves. It combines traditional email/password authentication with facial recognition technology.
+FaceSecure AI est une application web conçue pour offrir aux utilisateurs une méthode d'authentification sécurisée et pratique. Elle combine l'authentification classique par adresse e-mail et mot de passe avec la technologie de reconnaissance faciale.
 
-The system allows users to create an account, register facial reference images using their camera, and use facial recognition as an authentication method.
+Le système permet aux utilisateurs de créer un compte, d'enregistrer des images de référence de leur visage à l'aide de leur caméra et d'utiliser la reconnaissance faciale comme méthode d'authentification.
 
 ---
 
-## Table of Contents
+## Table des matières
 
-- [Project Overview](#project-overview)
-- [Objectives](#objectives)
-- [Main Features](#main-features)
-- [How It Works](#how-it-works)
-- [Technologies Used](#technologies-used)
-- [System Architecture](#system-architecture)
-- [Project Structure](#project-structure)
+- [Présentation du projet](#présentation-du-projet)
+- [Objectifs](#objectifs)
+- [Fonctionnalités principales](#fonctionnalités-principales)
+- [Fonctionnement du système](#fonctionnement-du-système)
+- [Technologies utilisées](#technologies-utilisées)
+- [Architecture du système](#architecture-du-système)
+- [Structure du projet](#structure-du-projet)
 - [Installation](#installation)
-- [Running the Application](#running-the-application)
-- [Security](#security)
-- [Testing](#testing)
-- [Future Improvements](#future-improvements)
-- [Team](#team)
-- [Supervisor](#supervisor)
+- [Exécution de l'application](#exécution-de-lapplication)
+- [Sécurité](#sécurité)
+- [Tests](#tests)
+- [Améliorations futures](#améliorations-futures)
+- [Équipe du projet](#équipe-du-projet)
+- [Encadrant](#encadrant)
 
 ---
 
-## Project Overview
+## Présentation du projet
 
-FaceSecure AI aims to improve the authentication process by integrating artificial intelligence into a web application.
+FaceSecure AI a pour objectif d'améliorer le processus d'authentification en intégrant l'intelligence artificielle dans une application web.
 
-Instead of relying only on passwords, the application provides an additional authentication method based on facial recognition.
+Au lieu de se baser uniquement sur les mots de passe, l'application propose une méthode d'authentification supplémentaire basée sur la reconnaissance faciale.
 
-Users can register with their personal information and capture three facial reference images. These images are used as reference data during the facial recognition process.
+L'utilisateur peut créer un compte en renseignant ses informations personnelles et en capturant trois images de référence de son visage. Ces images sont utilisées comme données de référence lors du processus de reconnaissance faciale.
 
-The application combines a React frontend, a Flask backend, a database, and computer vision technologies to manage authentication and facial data.
+L'application combine un frontend développé avec React, un backend développé avec Flask, une base de données et des technologies de vision par ordinateur pour gérer l'authentification et les données faciales.
 
-## Objectives
+## Objectifs
 
-The main objectives of FaceSecure AI are:
+Les principaux objectifs de FaceSecure AI sont :
 
-- Develop a web-based authentication platform.
-- Integrate facial recognition into the authentication process.
-- Allow users to register their faces using a camera.
-- Combine traditional password authentication with facial authentication.
-- Store and manage user information securely.
-- Provide a simple and user-friendly interface.
-- Explore the use of artificial intelligence in identity verification.
+- Développer une plateforme d'authentification accessible via le web.
+- Intégrer la reconnaissance faciale dans le processus d'authentification.
+- Permettre aux utilisateurs d'enregistrer leur visage à l'aide d'une caméra.
+- Combiner l'authentification classique par mot de passe avec l'authentification faciale.
+- Stocker et gérer les informations des utilisateurs de manière sécurisée.
+- Proposer une interface simple et facile à utiliser.
+- Explorer l'utilisation de l'intelligence artificielle dans la vérification d'identité.
 
-## Main Features
+## Fonctionnalités principales
 
-### 1. User Registration
+### 1. Inscription des utilisateurs
 
-Users can create an account by providing their personal information, including:
+Les utilisateurs peuvent créer un compte en renseignant leurs informations personnelles, notamment :
 
-- Name
-- Email address
-- Password
+- Nom
+- Adresse e-mail
+- Mot de passe
 
-### 2. Facial Registration
+### 2. Enregistrement facial
 
-Users can activate their camera and capture three facial reference images.
+L'utilisateur peut activer sa caméra et capturer trois images de référence de son visage.
 
-The application uses the browser Camera API to access the camera and Canvas to capture images.
+L'application utilise la Camera API du navigateur pour accéder à la caméra et Canvas pour capturer les images.
 
-These images are transmitted to the backend for processing and registration.
+Les images capturées sont ensuite transmises au backend pour être traitées et enregistrées.
 
-### 3. Password Authentication
+### 3. Authentification par mot de passe
 
-Users can authenticate using their registered email address and password.
+Les utilisateurs peuvent s'authentifier en utilisant leur adresse e-mail et leur mot de passe enregistrés.
 
-### 4. Facial Recognition
+### 4. Reconnaissance faciale
 
-The application uses facial recognition technologies to analyze a captured face and compare it with registered facial data.
+L'application utilise des technologies de reconnaissance faciale pour analyser un visage capturé et le comparer aux données faciales déjà enregistrées.
 
-The system determines whether the detected face matches a registered user.
+Le système détermine si le visage détecté correspond à celui d'un utilisateur enregistré.
 
-### 5. Interactive Web Interface
+### 5. Interface web interactive
 
-The platform includes several pages:
+La plateforme comprend plusieurs pages :
 
-- **Home:** Introduces the FaceSecure AI platform.
-- **About:** Explains the project and its purpose.
-- **How It Works:** Describes the authentication process.
-- **Signup:** Allows users to create accounts and register facial images.
-- **Authentication:** Provides the password and facial authentication interface.
-
----
-
-## How It Works
-
-The application follows two main processes.
-
-### A. Registration Process
-
-1. The user opens the registration page.
-2. The user enters their personal information.
-3. The user activates the camera.
-4. The application captures three facial reference images.
-5. The images are sent to the Flask backend.
-6. The backend processes the information and stores the necessary data.
-
-### B. Authentication Process
-
-1. The user opens the authentication interface.
-2. The user chooses the available authentication method.
-3. For password authentication, the user enters their credentials.
-4. For facial authentication, the camera captures the user's face.
-5. The backend processes the captured image.
-6. The facial recognition system compares the face with registered facial data.
-7. The application returns the authentication result.
+- **Home :** Présente la plateforme FaceSecure AI et son objectif.
+- **About :** Fournit des informations sur le projet et son utilité.
+- **How It Works :** Explique les différentes étapes du fonctionnement du système.
+- **Signup :** Permet aux utilisateurs de créer un compte et d'enregistrer leurs images faciales.
+- **Authentication :** Propose les interfaces d'authentification par mot de passe et par reconnaissance faciale.
 
 ---
 
-## Technologies Used
+## Fonctionnement du système
+
+L'application repose sur deux processus principaux.
+
+### A. Processus d'inscription
+
+1. L'utilisateur accède à la page d'inscription.
+2. Il renseigne ses informations personnelles.
+3. Il active la caméra.
+4. L'application capture trois images de référence de son visage.
+5. Les images sont envoyées au backend Flask.
+6. Le backend traite les informations et enregistre les données nécessaires.
+
+### B. Processus d'authentification
+
+1. L'utilisateur accède à l'interface d'authentification.
+2. Il choisit la méthode d'authentification disponible.
+3. Pour l'authentification par mot de passe, il saisit ses identifiants.
+4. Pour l'authentification faciale, la caméra capture son visage.
+5. Le backend traite l'image capturée.
+6. Le système de reconnaissance faciale compare le visage avec les données faciales enregistrées.
+7. L'application affiche le résultat de l'authentification.
+
+---
+
+## Technologies utilisées
 
 ### Frontend
 
-| Technology | Purpose |
+| Technologie | Utilisation |
 |---|---|
-| React.js | Building the user interface |
-| Vite | Frontend development and build tool |
-| JavaScript (JSX) | Application logic and components |
-| Tailwind CSS | Interface styling |
-| React Router | Navigation between pages |
-| Framer Motion | Animations and transitions |
-| Lucide React | Interface icons |
-| Camera API | Accessing the user's camera |
-| Canvas API | Capturing facial images |
+| React.js | Développement de l'interface utilisateur |
+| Vite | Outil de développement et de compilation du frontend |
+| JavaScript (JSX) | Logique de l'application et création des composants |
+| Tailwind CSS | Mise en forme de l'interface |
+| React Router | Navigation entre les différentes pages |
+| Framer Motion | Animations et transitions |
+| Lucide React | Icônes de l'interface |
+| Camera API | Accès à la caméra de l'utilisateur |
+| Canvas API | Capture des images faciales |
 
 ### Backend
 
-| Technology | Purpose |
+| Technologie | Utilisation |
 |---|---|
-| Python | Backend programming |
-| Flask | Creating the backend application |
-| Flask-CORS | Managing cross-origin requests |
+| Python | Langage de programmation du backend |
+| Flask | Développement de l'application backend |
+| Flask-CORS | Gestion des requêtes entre différentes origines |
 
-### Database
+### Base de données
 
-| Technology | Purpose |
+| Technologie | Utilisation |
 |---|---|
-| SQLite | Storing application data |
+| SQLite | Stockage des données de l'application |
 
-### Artificial Intelligence and Computer Vision
+### Intelligence artificielle et vision par ordinateur
 
-| Technology | Purpose |
+| Technologie | Utilisation |
 |---|---|
-| TensorFlow | Machine learning framework |
-| Keras | Building and working with deep learning models |
-| OpenCV | Image processing and face detection |
-| NumPy | Numerical operations and image data processing |
-| Pillow | Image manipulation and processing |
-| Google Colab | Model experimentation and development |
+| TensorFlow | Framework de machine learning |
+| Keras | Création et utilisation de modèles de deep learning |
+| OpenCV | Traitement d'images et détection de visages |
+| NumPy | Opérations numériques et traitement des données d'images |
+| Pillow | Manipulation et traitement des images |
+| Google Colab | Expérimentation et développement du modèle |
 
-### Security
+### Sécurité
 
-| Technology | Purpose |
+| Technologie | Utilisation |
 |---|---|
-| PyJWT | JSON Web Token handling |
-| Cryptography | Cryptographic operations |
-| Fernet | Data encryption |
-| Password Hashing | Protecting user passwords |
+| PyJWT | Gestion des JSON Web Tokens |
+| Cryptography | Opérations cryptographiques |
+| Fernet | Chiffrement des données |
+| Hachage des mots de passe | Protection des mots de passe des utilisateurs |
 
-### Testing and Development Tools
+### Tests et outils de développement
 
 - Pytest
 - Git
@@ -173,37 +173,37 @@ The application follows two main processes.
 
 ---
 
-## System Architecture
+## Architecture du système
 
-FaceSecure AI follows a frontend-backend architecture.
+FaceSecure AI adopte une architecture basée sur la séparation entre le frontend et le backend.
 
-### Frontend Layer
+### Couche Frontend
 
-The React application provides the interface through which users interact with the platform.
+L'application React fournit l'interface permettant aux utilisateurs d'interagir avec la plateforme.
 
-It handles navigation, form inputs, camera access, image capture, and the display of authentication results.
+Elle gère la navigation, les formulaires, l'accès à la caméra, la capture des images et l'affichage des résultats d'authentification.
 
-### Backend Layer
+### Couche Backend
 
-The Flask application receives requests from the frontend and manages the application's backend operations.
+L'application Flask reçoit les requêtes provenant du frontend et assure la gestion des opérations côté serveur.
 
-It handles user-related operations, authentication requests, image processing, and communication with the database and facial recognition components.
+Elle prend en charge les opérations liées aux utilisateurs, les demandes d'authentification, le traitement des images ainsi que la communication avec la base de données et les composants de reconnaissance faciale.
 
-### Database Layer
+### Couche Base de données
 
-SQLite is used to store the application's structured data, including user information and the data required by the authentication process.
+SQLite est utilisée pour stocker les données structurées de l'application, notamment les informations des utilisateurs et les données nécessaires au processus d'authentification.
 
-### Facial Recognition Layer
+### Couche de reconnaissance faciale
 
-The facial recognition component processes facial images using computer vision and deep learning technologies.
+Le composant de reconnaissance faciale traite les images à l'aide de technologies de vision par ordinateur et de deep learning.
 
-Its purpose is to identify and compare facial information during authentication.
+Son rôle est d'identifier et de comparer les informations faciales lors du processus d'authentification.
 
 ---
 
-## Project Structure
+## Structure du projet
 
-The following is a suggested organization of the project:
+Voici une structure indicative de l'organisation du projet :
 
 ```text
 FaceSecure-AI/
@@ -235,68 +235,68 @@ FaceSecure-AI/
 └── README.md
 ```
 
-*Note: This structure is illustrative. Update it to match the actual folders and files in the repository.*
+*Remarque : Cette structure est proposée à titre indicatif. Elle doit être adaptée à l'organisation réelle des dossiers et des fichiers du projet.*
 
 ---
 
 ## Installation
 
-### Prerequisites
+### Prérequis
 
-Before installing the project, make sure the following tools are available:
+Avant d'installer le projet, assurez-vous de disposer des outils suivants :
 
 - Python
-- Node.js and npm
+- Node.js et npm
 - Git
-- A modern web browser with camera access
+- Un navigateur web récent prenant en charge l'accès à la caméra.
 
-### 1. Clone the Repository
+### 1. Cloner le dépôt GitHub
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <URL_DE_VOTRE_DEPOT_GITHUB>
 ```
 
-Navigate to the project directory:
+Accéder au dossier du projet :
 
 ```bash
 cd FaceSecure-AI
 ```
 
-### 2. Install Frontend Dependencies
+### 2. Installer les dépendances du frontend
 
-Navigate to the frontend directory:
+Accéder au dossier frontend :
 
 ```bash
 cd frontend
 ```
 
-Install the required packages:
+Installer les dépendances :
 
 ```bash
 npm install
 ```
 
-### 3. Install Backend Dependencies
+### 3. Installer les dépendances du backend
 
-Open another terminal and navigate to the backend directory:
+Ouvrir un autre terminal et accéder au dossier backend :
 
 ```bash
 cd backend
 ```
 
-Create a virtual environment:
+Créer un environnement virtuel :
 
 ```bash
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activer l'environnement virtuel sous Windows :
 
 ```bash
 venv\Scripts\activate
 ```
 
-Install the Python dependencies:
+Installer les dépendances Python :
 
 ```bash
 pip install -r requirements.txt
@@ -304,65 +304,65 @@ pip install -r requirements.txt
 
 ---
 
-## Running the Application
+## Exécution de l'application
 
-The frontend and backend must be started separately.
+Le frontend et le backend doivent être lancés séparément.
 
-### Start the Backend
+### Lancer le Backend
 
-From the backend directory, activate the virtual environment and run the Flask application using its configured entry point.
+Depuis le dossier backend, activer l'environnement virtuel et exécuter l'application Flask à partir de son fichier principal.
 
-For example:
+Par exemple :
 
 ```bash
 python app.py
 ```
 
-### Start the Frontend
+### Lancer le Frontend
 
-From the frontend directory:
+Depuis le dossier frontend :
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed by Vite in your browser.
+Ouvrir ensuite dans le navigateur l'adresse locale affichée par Vite.
 
-**Important:** The exact commands and entry-point filenames should match the configuration of the repository.
-
----
-
-## Security
-
-Security is an important part of FaceSecure AI because the application handles personal information and facial data.
-
-The project uses or integrates the following security technologies:
-
-- Password hashing to avoid storing passwords as plain text.
-- JWT for token-based authentication.
-- Fernet encryption for protecting supported sensitive data.
-- Flask-CORS for controlling cross-origin communication.
-
-Access to the camera requires the user's browser permission.
-
-Facial images and authentication data should be handled carefully and should not be exposed publicly.
+**Remarque :** Les commandes et les noms des fichiers d'exécution doivent correspondre à la configuration réelle du projet.
 
 ---
 
-## Testing
+## Sécurité
 
-Pytest is used for backend testing.
+La sécurité constitue un aspect important de FaceSecure AI, car l'application manipule des informations personnelles et des données faciales.
 
-Testing can cover:
+Le projet utilise ou intègre les technologies de sécurité suivantes :
 
-- User registration.
-- Password authentication.
-- Backend request handling.
-- Facial recognition processing.
-- Database operations.
-- Authentication responses.
+- Le hachage des mots de passe afin d'éviter leur stockage en texte brut.
+- JWT pour l'authentification basée sur des jetons.
+- Le chiffrement Fernet pour protéger les données sensibles concernées.
+- Flask-CORS pour gérer les communications entre différentes origines.
 
-Run the available tests from the backend environment:
+L'accès à la caméra nécessite l'autorisation de l'utilisateur depuis son navigateur.
+
+Les images faciales et les données d'authentification doivent être manipulées avec précaution et ne doivent pas être exposées publiquement.
+
+---
+
+## Tests
+
+Pytest est utilisé pour effectuer les tests du backend.
+
+Les tests peuvent porter sur :
+
+- L'inscription des utilisateurs.
+- L'authentification par mot de passe.
+- Le traitement des requêtes du backend.
+- Le traitement lié à la reconnaissance faciale.
+- Les opérations sur la base de données.
+- Les réponses du système d'authentification.
+
+Pour lancer les tests disponibles depuis l'environnement backend :
 
 ```bash
 pytest
@@ -370,23 +370,23 @@ pytest
 
 ---
 
-## Future Improvements
+## Améliorations futures
 
-Possible improvements include:
+Plusieurs améliorations peuvent être envisagées pour faire évoluer le projet :
 
-- Improving facial recognition accuracy.
-- Adding liveness detection to reduce the risk of photo-based spoofing.
-- Improving recognition under different lighting conditions.
-- Adding more detailed authentication logs.
-- Improving error handling and user feedback.
-- Strengthening privacy and data protection.
-- Optimizing the application's performance.
+- Améliorer la précision de la reconnaissance faciale.
+- Ajouter un système de détection de présence réelle (*Liveness Detection*) afin de limiter les tentatives d'usurpation à l'aide de photographies.
+- Améliorer la reconnaissance dans différentes conditions d'éclairage.
+- Ajouter un système de journalisation des authentifications.
+- Améliorer la gestion des erreurs et les messages destinés aux utilisateurs.
+- Renforcer la confidentialité et la protection des données.
+- Optimiser les performances de l'application.
 
 ---
 
-## Team
+## Équipe du projet
 
-This project was developed by:
+Ce projet a été réalisé par :
 
 1. Khaoula Bhaou
 2. Khadija Echouiaar
@@ -395,10 +395,10 @@ This project was developed by:
 5. Nadia Errafiyi
 6. Nouhaila Bouallal
 
-## Supervisor
+## Encadrant
 
 **M. Louriga Zineedine**
 
 ---
 
-**FaceSecure AI — Combining Artificial Intelligence and Web Technologies for Smarter Authentication.**
+**FaceSecure AI — Combiner l'intelligence artificielle et les technologies web pour une authentification plus intelligente.**
