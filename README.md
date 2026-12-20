@@ -388,12 +388,12 @@ Plusieurs améliorations peuvent être envisagées pour faire évoluer le projet
 
 Ce projet a été réalisé par :
 
-1. Khaoula Bhaou (https://github.com/khaoulabhaou)
-2. Khadija Echouiaar
-3. Tanirt Lachgar
-4. Noura Baihamou
-5. Nadia Errafiyi
-6. Nouhaila Bouallal
+1. [Khaoula Bhaou](https://github.com/khaoulabhaou)
+2. [Khadija Echouiaar](https://github.com/kechouiaar-ops)
+3. [Tanirt Lachgar](https://github.com/tanirt-lachgar)
+4. [Noura Baihamou](https://github.com/nawalban777-png)
+5. [Nadia Errafiyi](https://github.com/nadiaerrafiy68)
+6. [Nouhaila Bouallal](https://github.com/NouhailaBouallal)
 
 ## Encadrant
 
